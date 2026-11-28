@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>ClockTally (时账簿) — Support &amp; Help</title>
+  <meta name="description" content="Official support and help center for ClockTally (时账簿) — offline-first iOS time tracker, quick work log, overtime calculator, and clean PDF invoice generator.">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ct-lang");
+        var lang = saved || (navigator.language && navigator.language.toLowerCase().startsWith("zh") ? "zh" : "en");
+        document.documentElement.dataset.lang = lang;
+        document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img src="assets/app-icon.png" alt="ClockTally App Icon" width="40" height="40">
+        <span>ClockTally · 时账簿</span>
+      </a>
+      <nav class="nav-actions" aria-label="Primary">
+        <a class="nav-link" href="./" aria-current="page">
+          <span data-i18n="en">Support</span>
+          <span data-i18n="zh">支持与帮助</span>
+        </a>
+        <a class="nav-link" href="privacy.html">
+          <span data-i18n="en">Privacy Policy</span>
+          <span data-i18n="zh">隐私政策</span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="false">中文</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card hero">
+        <img class="hero-icon" src="assets/app-icon.png" alt="ClockTally Icon" width="96" height="96">
+        <div>
+          <span class="badge">
+            <span data-i18n="en">iOS 17+ · 100% Offline-First · Zero Accounts</span>
+            <span data-i18n="zh">iOS 17+ · 纯本地离线 · 零账号追踪</span>
+          </span>
+          <h1>
+            <span data-i18n="en">ClockTally Support</span>
+            <span data-i18n="zh">时账簿 · 支持与帮助</span>
+          </h1>
+          <p class="lead">
+            <span data-i18n="en">Fast work-hour tracking, per-session billing, automatic overtime math, Dynamic Island live timer, and clean A4 / US Letter PDF invoices — built with privacy first.</span>
+            <span data-i18n="zh">专为自由职业、兼职零工与小时工打造的离线工时记账与极简 PDF 请款单工具：支持按小时/按次快速补录、实时灵动岛打卡与自动加班算薪。</span>
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/bean1221/clocktally-site/issues" target="_blank" rel="noopener">
+              <span data-i18n="en">Report an Issue / Feedback</span>
+              <span data-i18n="zh">提交问题反馈 / 功能建议</span>
+            </a>
+            <a class="btn btn-secondary" href="privacy.html">
+              <span data-i18n="en">Read Privacy Policy</span>
+              <span data-i18n="zh">查看隐私政策</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid" aria-label="Key capabilities">
+        <article class="feature-card">
+          <h3>
+            <span data-i18n="en">Quick Log &amp; Live Timer</span>
+            <span data-i18n="zh">快速补录 + 实时打卡</span>
+          </h3>
+          <p>
+            <span data-i18n="en">Log hours directly (1h–8h presets), bill flat per-session jobs, enter time ranges, or run the live timer on Lock Screen and Dynamic Island.</span>
+            <span data-i18n="zh">支持按小时直填、按次/按件固定收费、起止时间段补录，以及支持暂停与一键扣休 15 分钟的灵动岛实时计时。</span>
+          </p>
+        </article>
+        <article class="feature-card">
+          <h3>
+            <span data-i18n="en">Clean PDF Invoices &amp; CSV</span>
+            <span data-i18n="zh">极简 PDF 请款单与 CSV</span>
+          </h3>
+          <p>
+            <span data-i18n="en">Generate A4 or US Letter PDF invoices with auto numbering, optional client BILL TO info, and linked Draft / Sent / Paid tracking.</span>
+            <span data-i18n="zh">一键汇总未开单工时生成 A4 / US Letter 矢量 PDF 账单，自动编号并联动跟踪「未开单 → 已开单 → 已收款」。</span>
+          </p>
+        </article>
+        <article class="feature-card">
+          <h3>
+            <span data-i18n="en">Private by Architecture</span>
+            <span data-i18n="zh">纯本地存储与私有备份</span>
+          </h3>
+          <p>
+            <span data-i18n="en">No backend servers, no ads, and no analytics SDKs. Optional private Apple iCloud sync plus full local JSON backup &amp; restore.</span>
+            <span data-i18n="zh">无后端服务器、无广告与统计 SDK；支持个人私有 iCloud 同步与完整 JSON 本地导出/恢复。</span>
+          </p>
+        </article>
+      </section>
+
+      <section class="card accordion" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">
+          <span data-i18n="en">Frequently Asked Questions</span>
+          <span data-i18n="zh">常见问题（FAQ）</span>
+        </h2>
+
+        <details open>
+          <summary>
+            <span data-i18n="en">How do I restore my ClockTally Pro purchase on a new iPhone?</span>
+            <span data-i18n="zh">换了新手机后，如何恢复已买断的「时账簿 Pro」？</span>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="en">Make sure you are signed into the same Apple Account in iOS Settings, open ClockTally → Settings → Upgrade to Pro, and tap "Restore Purchases". Apple StoreKit 2 verifies your entitlement instantly with no account login required.</p>
+            <p data-i18n="zh">请确保新设备在系统设置中登录了购买时使用的同一个 Apple 账号，打开「时账簿 → 设置 → 升级 Pro」，点击「恢复购买」即可通过 Apple StoreKit 2 立即恢复权益。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span data-i18n="en">Do I have to leave the timer running all day to record hours?</span>
+            <span data-i18n="zh">一定要一直开着计时器打卡吗？零工可以完工后直接填几小时或按次算钱吗？</span>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="en">Not at all. Tap "Quick Log" on the Clock In tab to log by total hours (with 1h / 2h / 3h / 4h / 6h / 8h quick pills and 0.5h steps), by fixed per-session price, or by exact start–end time range. The live timer is completely optional and uses timestamps so it uses zero background battery.</p>
+            <p data-i18n="zh">完全不需要。首页可直接点击「快速记一笔」，默认支持按小时直填（1h/2h/3h/4h/6h/8h 快捷按钮 + 0.5h 步进），也可切换「按次/按件计费」或「起止时间段」。实时打卡也基于时间戳计算，后台零耗电。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span data-i18n="en">How do I back up or transfer my data?</span>
+            <span data-i18n="zh">如何备份数据或同步到另一台苹果设备？</span>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="en">You can export a complete JSON backup anytime from Settings → Data &amp; Backup → Export JSON Backup, and restore it on any device without duplicating existing records. ClockTally Pro also supports optional Private iCloud Sync using your own Apple iCloud container.</p>
+            <p data-i18n="zh">你可以随时在「设置 → 数据与备份」中导出完整的 JSON 备份文件，在任意设备上导入即可无损恢复（支持按 UUID 自动去重合并）。升级 Pro 后还可在设置中开启「私有 iCloud 同步」。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span data-i18n="en">What happens if I archive a client instead of deleting them?</span>
+            <span data-i18n="zh">「归档客户」和「删除客户」有什么区别？</span>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="en">Archiving hides a finished client from the active clock-in switcher and active list while preserving 100% of their past shifts, revenue statistics, and PDF invoices. You can unarchive them anytime under Archived Clients.</p>
+            <p data-i18n="zh">「归档客户」会将其从首页打卡选择器和活跃列表中隐藏，但完整保留其所有历史工时、收入统计与历史 PDF 账单，且随时可在底部「已归档客户」中恢复；「删除客户」会永久清空其关联工时，建议已合作过的客户优先选择归档。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span data-i18n="en">How do I contact the developer or report a bug?</span>
+            <span data-i18n="zh">遇到问题或有功能建议，怎么联系开发者？</span>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="en">Please open an issue on our public support board at <a href="https://github.com/bean1221/clocktally-site/issues" target="_blank" rel="noopener">github.com/bean1221/clocktally-site/issues</a> with your iOS version and steps to reproduce. We review all reports promptly.</p>
+            <p data-i18n="zh">欢迎前往公开支持页 <a href="https://github.com/bean1221/clocktally-site/issues" target="_blank" rel="noopener">github.com/bean1221/clocktally-site/issues</a> 提交 Issue，附上你的 iOS 版本与简要说明，我们会尽快回复并跟进修复。</p>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 ClockTally (时账簿) · <a href="privacy.html">Privacy Policy / 隐私政策</a> · <a href="https://github.com/bean1221/clocktally-site/issues" target="_blank" rel="noopener">Support Issues</a></p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll("[data-set-lang]");
+      function applyLang(lang) {
+        document.documentElement.dataset.lang = lang;
+        document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+        buttons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.dataset.setLang === lang ? "true" : "false");
+        });
+        try { localStorage.setItem("ct-lang", lang); } catch (e) {}
+      }
+      applyLang(document.documentElement.dataset.lang || "en");
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.dataset.setLang);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
